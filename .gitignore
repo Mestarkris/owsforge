@@ -1,0 +1,4 @@
+venv/
+vault.json
+.env
+__pycache__/
